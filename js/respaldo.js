@@ -20,13 +20,13 @@ window.SITIO_RESPALDO={
   "atencion": "Atención todos los días"
  },
  "inicio": {
-  "etiqueta": "Admisión San Marcos 2027 · 100% virtual",
+  "etiqueta": "Ciclo Veranito · inicia el 4 de enero · 100% virtual",
   "titulo": "Tu éxito",
   "titulo_resaltado": "empieza hoy.",
   "texto": "Tu esfuerzo tiene un propósito: ingresar. Preparación preuniversitaria con docentes comprometidos, método, disciplina y acompañamiento hasta lograrlo.",
   "datos": [
    {
-    "valor": "S/ 59",
+    "valor": "S/ 79",
     "texto": "al mes"
    },
    {
@@ -39,6 +39,10 @@ window.SITIO_RESPALDO={
    }
   ],
   "promociones": [
+   {
+    "imagen": "img/veranito.jpg",
+    "descripcion": "Ciclo Veranito, inicio 4 de enero. Turnos mañana 8 am a 12 pm y noche 6 pm a 10 pm"
+   },
    {
     "imagen": "img/semianual.jpg",
     "descripcion": "Ciclo semianual y repaso San Marcos virtual a S/59 al mes"
@@ -59,9 +63,22 @@ window.SITIO_RESPALDO={
  },
  "ciclos": [
   {
+   "nombre": "Ciclo Veranito",
+   "etiqueta": "Inicio: 4 de enero",
+   "precio": "S/ 79",
+   "periodo": "al mes",
+   "imagen": "img/veranito.jpg",
+   "puntos": [
+    "Turno mañana (8:00 am a 12:00 pm) o noche (6:00 pm a 10:00 pm)",
+    "Matemáticas, Ciencias y Letras",
+    "Niveles básico, intermedio y avanzado",
+    "Seminario y examen de prueba los sábados"
+   ]
+  },
+  {
    "nombre": "Semianual + Repaso San Marcos",
    "etiqueta": "Virtual",
-   "precio": "S/ 59",
+   "precio": "S/ 79",
    "periodo": "al mes",
    "imagen": "img/semianual.jpg",
    "puntos": [
@@ -74,19 +91,19 @@ window.SITIO_RESPALDO={
   {
    "nombre": "Ciclo San Marcos",
    "etiqueta": "Virtual",
-   "precio": "S/ 59",
+   "precio": "S/ 79",
    "periodo": "al mes",
    "imagen": "img/sanmarcos.jpg",
    "puntos": [
     "Clases en vivo, turno mañana o noche",
     "Todos los cursos del examen",
-    "Seminarios dominicales desde 2 meses"
+    "Seminario y examen de prueba los sábados"
    ]
   },
   {
    "nombre": "Asegura tu Ingreso",
    "etiqueta": "Virtual · Repaso",
-   "precio": "S/ 59",
+   "precio": "S/ 79",
    "periodo": "al mes",
    "imagen": "img/ingreso.jpg",
    "puntos": [
@@ -99,45 +116,67 @@ window.SITIO_RESPALDO={
  "planes": [
   {
    "meses": "1 mes",
-   "precio": "S/ 59",
+   "precio": "S/ 79",
    "nota": ""
   },
   {
    "meses": "2 meses",
-   "precio": "S/ 100",
-   "nota": "Ahorras S/ 18"
+   "precio": "S/ 150",
+   "nota": "Ahorras S/ 8"
   },
   {
    "meses": "3 meses",
-   "precio": "S/ 150",
-   "nota": "Ahorras S/ 27"
+   "precio": "S/ 220",
+   "nota": "Ahorras S/ 17"
   }
  ],
- "beneficio": "Súper beneficio: matricúlate por 2 meses o más y obtén los seminarios dominicales gratis.",
+ "beneficio": "Te preparamos en tres niveles: básico, intermedio y avanzado. ¿A qué nivel quieres ingresar?",
  "horarios": [
   {
-   "turno": "Mañana",
-   "hora": "8:00 am a 11:00 am · lunes a sábado"
+   "turno": "Turno mañana",
+   "hora": "8:00 am a 12:00 pm"
   },
   {
-   "turno": "Noche",
-   "hora": "7:00 pm a 10:00 pm · lunes a sábado"
+   "turno": "Turno noche",
+   "hora": "6:00 pm a 10:00 pm"
   },
   {
-   "turno": "Domingo",
-   "hora": "Seminarios dominicales (gratis desde 2 meses)"
+   "turno": "Lunes",
+   "hora": "Aritmética + Razonamiento Verbal"
+  },
+  {
+   "turno": "Martes",
+   "hora": "Álgebra + Razonamiento Matemático"
+  },
+  {
+   "turno": "Miércoles",
+   "hora": "Geometría + Biología"
+  },
+  {
+   "turno": "Jueves",
+   "hora": "Trigonometría + Historia"
+  },
+  {
+   "turno": "Viernes",
+   "hora": "Física + Química"
+  },
+  {
+   "turno": "Sábado",
+   "hora": "Seminario (9:00 am a 11:00 am) y Examen de prueba (3:00 pm a 5:00 pm)"
   }
  ],
- "afiche_horarios": "img/horarios.jpg",
+ "afiche_horarios": "img/veranito.jpg",
  "cursos": [
   "Aritmética",
   "Álgebra",
   "Geometría",
   "Trigonometría",
+  "Razonamiento Matemático",
   "Física",
   "Química",
-  "Física matemática",
-  "Razonamiento matemático"
+  "Biología",
+  "Historia",
+  "Razonamiento Verbal"
  ],
  "recursos": [
   {
