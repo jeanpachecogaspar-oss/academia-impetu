@@ -1,0 +1,122 @@
+# Configuración del panel /admin (Decap CMS)
+backend:
+  name: git-gateway
+  branch: main
+locale: es
+media_folder: img/uploads
+public_folder: /img/uploads
+site_url: /
+display_url: /
+logo_url: /img/shield.jpg
+
+collections:
+  - name: sitio
+    label: Contenido de la web
+    editor: { preview: false }
+    files:
+      - name: sitio
+        label: Toda la web
+        file: content/sitio.json
+        format: json
+        fields:
+          - label: Contacto
+            name: contacto
+            widget: object
+            fields:
+              - label: Teléfonos
+                name: telefonos
+                widget: list
+                summary: "{{fields.numero}}"
+                fields:
+                  - { label: Número (9 dígitos), name: numero, widget: string, pattern: ['^[0-9 +]{9,15}$', 'Escribe solo números, por ejemplo 929 973 974'] }
+                  - { label: Mostrar botón de WhatsApp, name: whatsapp, widget: boolean, default: true }
+                  - { label: Mostrar botón de llamada, name: llamada, widget: boolean, default: true }
+              - { label: WhatsApp que recibe las matrículas, name: whatsapp_matricula, widget: string, pattern: ['^[0-9 +]{9,15}$', 'Solo números'] }
+              - { label: Correo, name: correo, widget: string }
+              - { label: Enlace de Facebook, name: facebook, widget: string }
+              - { label: Horario de atención, name: atencion, widget: string }
+          - label: Portada (inicio)
+            name: inicio
+            widget: object
+            fields:
+              - { label: Etiqueta superior, name: etiqueta, widget: string }
+              - { label: Título (blanco), name: titulo, widget: string }
+              - { label: Título (amarillo), name: titulo_resaltado, widget: string }
+              - { label: Texto, name: texto, widget: text }
+              - label: Datos destacados
+                name: datos
+                widget: list
+                summary: "{{fields.valor}} {{fields.texto}}"
+                fields:
+                  - { label: Valor, name: valor, widget: string }
+                  - { label: Texto, name: texto, widget: string }
+              - label: Afiches del carrusel
+                name: promociones
+                widget: list
+                summary: "{{fields.descripcion}}"
+                fields:
+                  - { label: Imagen (cuadrada), name: imagen, widget: image }
+                  - { label: Descripción corta, name: descripcion, widget: string }
+          - label: Ciclos
+            name: ciclos
+            widget: list
+            summary: "{{fields.nombre}} - {{fields.precio}}"
+            fields:
+              - { label: Nombre, name: nombre, widget: string }
+              - { label: Etiqueta, name: etiqueta, widget: string }
+              - { label: Precio, name: precio, widget: string }
+              - { label: Periodo, name: periodo, widget: string, default: al mes }
+              - { label: Imagen, name: imagen, widget: image }
+              - { label: Puntos, name: puntos, widget: list, field: { label: Punto, name: punto, widget: string } }
+          - label: Planes de pago
+            name: planes
+            widget: list
+            summary: "{{fields.meses}} - {{fields.precio}}"
+            fields:
+              - { label: Meses, name: meses, widget: string }
+              - { label: Precio, name: precio, widget: string }
+              - { label: Nota (ej. Ahorras S/ 18), name: nota, widget: string, required: false }
+          - { label: Beneficio destacado, name: beneficio, widget: text }
+          - label: Horarios
+            name: horarios
+            widget: list
+            summary: "{{fields.turno}}"
+            fields:
+              - { label: Turno, name: turno, widget: string }
+              - { label: Hora y días, name: hora, widget: string }
+          - { label: Afiche de horarios, name: afiche_horarios, widget: image }
+          - { label: Cursos, name: cursos, widget: list, field: { label: Curso, name: curso, widget: string } }
+          - label: Recursos (consejos)
+            name: recursos
+            widget: list
+            summary: "{{fields.titulo}}"
+            fields:
+              - { label: Título, name: titulo, widget: string }
+              - { label: Imagen, name: imagen, widget: image }
+              - { label: Enlace (publicación de Facebook), name: enlace, widget: string }
+          - label: Conócenos
+            name: conocenos
+            widget: object
+            fields:
+              - { label: Texto, name: texto, widget: text }
+              - label: Valores
+                name: valores
+                widget: list
+                summary: "{{fields.titulo}}"
+                fields:
+                  - { label: Título, name: titulo, widget: string }
+                  - { label: Texto, name: texto, widget: text }
+          - label: Sección clases virtuales
+            name: virtual
+            widget: object
+            fields:
+              - { label: Título, name: titulo, widget: string }
+              - { label: Texto, name: texto, widget: text }
+              - { label: Imagen, name: imagen, widget: image }
+              - label: Puntos
+                name: puntos
+                widget: list
+                summary: "{{fields.titulo}}"
+                fields:
+                  - { label: Título, name: titulo, widget: string }
+                  - { label: Texto, name: texto, widget: text }
